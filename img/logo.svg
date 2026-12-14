@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="280" viewBox="0 0 240 280" role="img" aria-label="Insignia de la I.E. N.° 30005 San Francisco de Asís, Palián, Huancayo">
+  <defs>
+    <linearGradient id="plata" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e4e7ec"/><stop offset="1" stop-color="#b9c0ca"/>
+    </linearGradient>
+    <linearGradient id="azul" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a8fd6"/><stop offset="1" stop-color="#1f62a8"/>
+    </linearGradient>
+    <linearGradient id="rojo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8202f"/><stop offset="1" stop-color="#9d1622"/>
+    </linearGradient>
+    <radialGradient id="medallon" cx=".5" cy=".42" r=".6">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#e9eef5"/><stop offset="1" stop-color="#c9d3df"/>
+    </radialGradient>
+    <linearGradient id="habito" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9a4a2e"/><stop offset="1" stop-color="#5e2715"/>
+    </linearGradient>
+    <path id="arco" d="M 54.2 174 A 70 70 0 1 1 185.8 174"/>
+  </defs>
+  <!-- Escudo -->
+  <path d="M14 18 Q14 10 22 10 L218 10 Q226 10 226 18 L226 150 C226 212 170 250 120 272 C70 250 14 212 14 150 Z" fill="url(#plata)" stroke="#8d96a3" stroke-width="2"/>
+  <path d="M24 64 L216 64 L216 150 C216 205 166 238 120 258 C74 238 24 205 24 150 Z" fill="url(#azul)"/>
+  <!-- Franja superior -->
+  <rect x="24" y="20" width="62" height="40" fill="url(#rojo)"/>
+  <rect x="154" y="20" width="62" height="40" fill="url(#rojo)"/>
+  <rect x="86" y="20" width="68" height="40" fill="#fbfbfb"/>
+  <text x="55" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#f2c230" text-anchor="middle">I</text>
+  <text x="185" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#f2c230" text-anchor="middle">E</text>
+  <text x="120" y="47" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#c99a1c" text-anchor="middle" letter-spacing="1">30005</text>
+  <!-- Texto en arco -->
+  <text font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" fill="#f6c532" letter-spacing="1.2">
+    <textPath href="#arco" startOffset="50%" text-anchor="middle">SAN FRANCISCO DE ASIS</textPath>
+  </text>
+  <!-- Medallón con San Francisco orando -->
+  <circle cx="120" cy="152" r="38" fill="url(#medallon)" stroke="#f6c532" stroke-width="2.5"/>
+  <circle cx="120" cy="128" r="12" fill="none" stroke="#f6c532" stroke-width="2" opacity=".9"/>
+  <circle cx="120" cy="131" r="9" fill="#d9a47c"/>
+  <path d="M112 126 q8 -6 16 0 q-2 -7 -8 -7 q-6 0 -8 7z" fill="#5e2715"/>
+  <path d="M103 182 C103 160 108 142 120 141 C132 142 137 160 137 182 Z" fill="url(#habito)"/>
+  <path d="M115 150 L120 144 L125 150 L122 162 L118 162 Z" fill="#d9a47c"/>
+  <path d="M98 182 Q120 176 142 182 L142 186 L98 186 Z" fill="#5e2715"/>
+  <line x1="120" y1="164" x2="120" y2="180" stroke="#e7d2a6" stroke-width="1.6"/>
+  <!-- Texto inferior -->
+  <text x="120" y="226" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#f6c532" text-anchor="middle" letter-spacing="1.5">PALIAN</text>
+  <text x="120" y="246" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#f6c532" text-anchor="middle" letter-spacing="1.5">HYO</text>
+</svg>
